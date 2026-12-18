@@ -1,10 +1,10 @@
-# Books Store
+# 📚 Books Store
 
 A responsive book store landing page built with React, Vite, and Tailwind CSS. It includes a featured-book hero carousel, bestseller cards, dark mode, app-download links, testimonials, and an order popup.
 
 ![Books Store homepage](./public/Hero.png)
 
-## Features
+## ✨ Features
 
 - Responsive layout for desktop and mobile devices
 - Interactive hero section with selectable featured books
@@ -16,7 +16,7 @@ A responsive book store landing page built with React, Vite, and Tailwind CSS. I
 - Customer testimonials
 - Scroll animations powered by AOS
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - React 18
 - Vite 5
@@ -26,20 +26,20 @@ A responsive book store landing page built with React, Vite, and Tailwind CSS. I
 - React Slick
 - Slick Carousel
 
-## Getting Started
+## 🚀 Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 18 or newer
 - npm
 
-### Installation
+### 📦 Installation
 
 ```bash
 npm install
 ```
 
-### Development
+### 💻 Development
 
 ```bash
 npm run dev
@@ -47,25 +47,25 @@ npm run dev
 
 Open the local URL shown by Vite, usually `http://localhost:5173`.
 
-### Production Build
+### 🏗️ Production Build
 
 ```bash
 npm run build
 ```
 
-### Preview the Production Build
+### 👀 Preview the Production Build
 
 ```bash
 npm run preview
 ```
 
-### Lint
+### 🔍 Lint
 
 ```bash
 npm run lint
 ```
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 book-store/
@@ -93,13 +93,13 @@ book-store/
 └── vite.config.js
 ```
 
-## Customization
+## 🎨 Customization
 
 - Update colors and fonts in `tailwind.config.js`.
 - Replace book images in `src/assets/books/`.
 - Update site graphics in `src/assets/website/`.
 - Edit book data and titles in the relevant components under `src/components/`.
 
-## Notes
+## 📝 Notes
 
 The current project uses local/static data and UI components. Order and download interactions are front-end demonstrations and are not connected to a payment or backend service.
