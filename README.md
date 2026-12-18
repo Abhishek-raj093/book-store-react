@@ -149,7 +149,3 @@ book-store/
 - AOS initializes page entrance animations in `App.jsx`.
 - React Slick and Slick Carousel support carousel-style UI components.
 - Order and app-download interactions are front-end demonstrations; no backend or payment service is currently configured.
-
-## 📄 License
-
-No license has been specified for this project.
