@@ -32,7 +32,6 @@ The project does not require a backend or external API. The book images and webs
 - Browse featured and trending books
 - Switch between highlighted books in the hero section
 - View top-book cards with ratings and authors
-- Play, pause, or control animations with the interface
 - Open an order popup from navigation or book cards
 - Switch between light and dark themes
 - View app-store and Google Play download links
